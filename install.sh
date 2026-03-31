@@ -363,9 +363,10 @@ main_menu() {
 		echo "  1) Download Windows ISO"
 		echo "  2) Install Fonts using Windows ISO"
 		echo "  3) Uninstall Fonts"
-		echo "  4) Exit"
+		echo "  4) Refresh Fonts Cache"
+		echo "  5) Exit"
 		echo
-		read -p "Choose option [1/2/3/4]: " menu_choice
+		read -p "Choose option [1/2/3/4/5]: " menu_choice
 
 		case "$menu_choice" in
 			1)
@@ -378,6 +379,11 @@ main_menu() {
 				uninstall_fonts_menu
 				;;
 			4)
+				fc-cache -f
+				echo "Font cache refreshed."
+				pause_return
+				;;
+			5)
 				exit 0
 				;;
 			*)

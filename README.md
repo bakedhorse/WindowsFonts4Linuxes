@@ -1,25 +1,53 @@
-#  Ubuntu-Full-Microsoft-Fonts
-Debian/Ubuntu based Linux distros only. This manually downloads Windows 10 from a user provided link or file, then extracts all the fonts and installs them.
+# Ubuntu Windows Font Installer
 
-# Installation / How-to Use
-In order to use, you need to make sure the script has proper permissions
-```
+For Debian or Ubuntu-based Linux distributions. This script can download a Windows ISO, extract the Windows fonts from it, install them, and uninstall them later.
+
+## Usage
+
+Make the script executable and run it as a normal user:
+
+```bash
 chmod +x install.sh
-```
-Then run the script. 
-MAKE SURE YOU DON'T RUN IT AS ROOT/SUDO, YOU WILL BE WARNED AND PROMPTED
-```
 ./install.sh
 ```
-Follow the directions given within the script.\
-\
-If you have any prompts after being asked for a URL, they are from commands used. You may skip them, however it's recommended to follow their directions
 
-# Self-providing an already existing ISO
-Normally, it's recommended to get the latest copy of Windows. However, you may provide a file.
-  1. You need to create a folder named "dump".
-  2. Drag and drop/Copy the ISO you have into the "dump" folder
-  3. Rename the ISO within the "dump" folder to "windows.iso"
-  4. Start the script like normal, but instead of putting a URL, put 'noneed'
-  5. Script *should* continue like normal
+Do not run it as root or with sudo. The script warns you if you do.
+
+## Menu Options
+
+When the script starts, it shows these options:
+
+1. Download Windows ISO
+2. Install Fonts using Windows ISO
+3. Uninstall Fonts
+
+### Download Windows ISO
+
+Paste a Microsoft-generated Windows 10 or Windows 11 ISO link when prompted.
+
+If you press Enter on an empty prompt, it returns to the menu without downloading.
+
+### Install Fonts using Windows ISO
+
+This installs fonts from `dump/windows.iso`.
+
+If the ISO does not exist, the script tells you and returns to the menu.
+
+You will be asked:
+
+1. Whether to install for your user only or system-wide
+2. Whether to overwrite existing font files in the target folder
+
+### Uninstall Fonts
+
+This shows a submenu with any detected font install locations and lets you remove them individually.
+
+## Using Your Own ISO
+
+If you already have a Windows ISO:
+
+1. Create the `dump` folder if it does not already exist.
+2. Place the ISO inside it.
+3. Rename the ISO to `windows.iso`.
+4. Use the Install Fonts option from the menu.
 
