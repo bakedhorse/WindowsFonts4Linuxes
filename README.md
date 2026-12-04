@@ -1,6 +1,12 @@
-# Ubuntu Windows Font Installer
+# WindowsFonts4Linuxes
 
-For Debian or Ubuntu-based Linux distributions. This script can download a Windows ISO, extract the Windows fonts from it, install them, and uninstall them later.
+Extract's Fonts from a provided Windows 11 (or 10) ISO and installs it for your Linux setup.<br>
+Will give a choice to be user-only or system-wide installed.
+
+> [!IMPORTANT]
+> **No Microsoft materials, such as Fonts or ISOs, are hosted or provided directly by this repository.** <br>
+> You must obtain your own ISO from Microsoft's website. The script will provide you instructions.
+
 
 ## Usage
 
